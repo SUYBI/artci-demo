@@ -3,6 +3,7 @@ import pickle
 import numpy as np
 from tensorflow.keras.models import load_model
 from sklearn.ensemble import IsolationForest
+from sklearn.preprocessing import StandardScaler
 
 
 # --- Base directory for loading model files (LOCAL + STREAMLIT CLOUD) ---
